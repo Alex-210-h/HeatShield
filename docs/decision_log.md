@@ -12,3 +12,9 @@ The region provides a mix of:
 ## Status
 Proposed — boundary to be verified
 using OpenStreetMap.
+## Decision 7 — Pilot Boundary
+
+- **Study area:** Sayajigunj and Fatehgunj, Vadodara.
+- **Boundary tool:** OpenStreetMap and uMap.
+- **Boundary status:** Preliminary, pending review.
+- **Research purpose:** Study pedestrian streets, estimated heat exposure, vegetation and cooling gaps.
